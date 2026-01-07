@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Book</title>
+
+	<style>
+		body
+		{
+			background-color: #fdf6f0;
+			padding: 40px;
+			font-family: Montserrat;
+		} 
+
+		.intro {
+			margin-bottom: 30px;
+			text-align: center;
+			font-family: 'Montserrat';
+		}
+
+		.intro h2 {
+			font-size: 2rem;
+			margin-bottom: 8px;
+			color: #333;
+		}
+
+		.intro p {
+			font-size: 1rem;
+			color: #666;
+			max-width: 500px;
+			margin:0 auto;
+		}
+
+		.book {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			margin-bottom: 40px;
+		}
+
+		.number {
+			background: white;
+			color: #ff7a5c;
+			width: 40px;
+			height: 40px;
+			border-radius: 10px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			font-weight: bold;
+			margin-bottom: 10px;
+			box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+		}
+
+		.cover {
+			width: 200px;
+			height: auto;
+			border-radius: 10px;
+			margin: 12px 0;
+			box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+		}
+
+		.title {
+			text-align: center;
+			font-size: 1rem;
+		}
+
+
+	</style>
+	
+</head>
+<body>
+
+	<section class="intro">
+		<h2>Favourite Books</h2>
+		<p>These books hold stories that stayed with me long after I turned the last page</p>
+	</section>
+
+	<div class="book">
+		<div class="number">1</div>
+		<img src="image/terhenti.jpg" alt="Book 1" class="cover">
+		<div class="title">Pada Masa yang Terhenti</div>
+	</div>
+
+	<div class="book">
+		<div class="number">2</div>
+		<img src="image/sofea.jpg" alt="Book 2" class="cover">
+		<div class="title">Bayang Sofea</div>
+	</div>
+
+	<div class="book">
+		<div class="number">3</div>
+		<img src="image/raja.jpg" alt="Book 3" class="cover">
+		<div class="title">Mahadewi Raja</div>
+	</div>
+
+</body>
+</html>

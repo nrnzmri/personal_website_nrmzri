@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Music</title>
+
+	<style>
+		body {
+			background-color: #fdf6f0;
+			padding: 40px;
+			font-family: Montserrat;
+		}
+
+		.intro {
+			margin-bottom: 40px;
+			text-align: center;
+		}
+
+		.intro h2 {
+			font-size: 2rem;
+			margin-bottom: 8px;
+			color: #333;
+		}
+
+		.intro p {
+			font-size: 1rem;
+			color: #666;
+			max-width: 500px;
+			margin: 0 auto;
+		}
+
+		.music {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			margin-bottom: 40px;
+		}
+
+		.number {
+			background: white;
+			color: #ff7a5c;
+			width: 40px;
+			height: 40px;
+			border-radius: 10px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			font-weight: bold;
+			margin-bottom: 10px;
+			box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+			}
+
+		.cover {
+			width: 150px;
+			height: auto;
+			border-radius: 12px;
+			box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+			transition: transform 0.2 ease;
+		}
+
+		.cover:hover {
+			transform: scale(1.05);
+		}
+
+		.title {
+			margin-top: 10px;
+			text-align: center;
+			font-size: 1rem;
+			color: #333;
+		}
+
+		.artist {
+			font-size: 0.9rem;
+			color: #777;
+		}
+
+		a{
+			text-decoration: none;
+		}
+	</style>
+</head>
+<body>
+
+	<section class="intro">
+		<h2> Top 3 Favourite Music</h2>
+		<p>Songs that I enjoy and often listen to.</p>
+	</section>
+
+	<div class="music">
+		<div class="number">1</div>
+		<a href="https://youtu.be/fqS4yJEX1IA?si=5dmZdg5kt_c5Em0F" target="_blank">
+		<img src="image/nidji.jpeg" alt="Song 1" class="cover">
+	</a>
+	<div class="title">
+		Sumpah dan Cinta Matiku<br>
+		<span class="artist">Nidji</span>
+	</div>
+        </div>
+
+        <div class="music">
+        	<div class="number">2</div>
+        	<a href="https://youtu.be/T-5D-ROSBFo?si=Z-TCyZ__AYVrqZME" target="_blank">
+        		<img src="image/faizaltahir.jpeg" alt="Song 2" class="cover">
+        	</a>
+        	<div class="title">
+        		Kasih Tercipta<br>
+        		<span class="artist">Faizal Tahir</span>
+        	</div>
+        </div>
+
+        <div class="music">
+        	<div class="number">3</div>
+        	<a href="https://youtu.be/dqyyIUnCUuQ?si=7iC_qsVRs_i8_jpc" target="_blank">
+        		<img src="image/hyperact.jpeg" alt="Song 3" class="cover">
+        	</a>
+        	<div class="title">
+        		Hanya Aku<br>
+        		<span class="artist">Hyper Act</span>
+        	</div>
+        </div>
+
+</body>
+</html>
